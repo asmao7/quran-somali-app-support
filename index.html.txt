@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quran Somali App Support</title>
+</head>
+<body>
+    <h1>Quran Somali App Support</h1>
+    <p>If you have questions, issues, or feedback about the Quran Somali app, contact:</p>
+    <ul>
+        <li>Email: <a href="mailto:asmaabdulazizcodes@gmail.com">asmaabdulazizcodes@gmail.com</a></li>
+        <li>Phone: +5873345986</li>
+    </ul>
+    <p>We’re happy to help you with app usage and technical support!</p>
+</body>
+</html>
